@@ -1,0 +1,140 @@
+import { Link } from 'react-router-dom'
+import footerLogo from '@/assets/images/zcaleup-logo-footer.png'
+
+const WHATSAPP_NUMBER = '919876543210'
+const WHATSAPP_URL = `https://wa.me/91${WHATSAPP_NUMBER.replace(/\D/g, '')}`
+
+const productLinks = [
+  { to: '/#solutions', label: 'Overview' },
+  { to: '/#solutions', label: 'Modules' },
+  { to: '/#industries', label: 'Industry Solutions' },
+  { to: '/contact', label: 'Book a Demo' },
+]
+
+const solutionsLinks = [
+  { to: '/contact', label: 'Manufacturing ERP' },
+  { to: '/contact', label: 'Travel & Expense ERP' },
+  { to: '/contact', label: 'Construction ERP' },
+]
+
+const companyLinks = [
+  { to: '/contact', label: 'About Us' },
+  { to: '/contact', label: 'Contact Us' },
+  { to: '/#support', label: 'Implementation & Support' },
+  { to: '#', label: 'Privacy Policy' },
+  { to: '#', label: 'Terms & Conditions' },
+]
+
+const socialLinks = [
+  { href: 'https://instagram.com/zcaleup', label: 'Instagram', icon: 'M12 2.163c3.204 0 3.584.012 4.85.07 3.252.268 4.771 1.691 5.077 4.927.06 1.281.058 2.43.058 3.37v1.69c0 1.004.006 2.153-.058 3.37-.306 3.236-1.825 4.659-5.077 4.927-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.85-.07-3.26-.268-4.771-1.691-5.077-4.927-.06-1.281-.058-2.43-.058-3.37V5.533c0-1.004.006-2.153.058-3.37.306-3.236 1.825-4.659 5.077-4.927C8.416 2.175 8.794 2.163 12 2.163zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.649.273 7.018v4.964C.273 16.351 2.695 18.728 7.052 18.928c1.28.058 1.64.072 4.948.072 3.302 0 3.644-.014 4.948-.072 4.354-.2 6.78-2.618 6.979-6.96.06-1.28.076-1.638.076-4.948 0-3.309-.016-3.668-.076-4.948-.2-4.354-2.617-6.78-6.979-6.96C15.668.014 15.26 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z' },
+  { href: 'https://facebook.com/zcaleup', label: 'Facebook', icon: 'M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z' },
+  { href: 'https://x.com/zcaleup', label: 'X (Twitter)', icon: 'M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z' },
+  { href: WHATSAPP_URL, label: 'WhatsApp', icon: 'M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z' },
+]
+
+function SocialIcon({ href, label, icon }: { href: string; label: string; icon: string }) {
+  return (
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center text-white hover:bg-primary-500 transition-colors"
+      aria-label={label}
+    >
+      <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+        <path d={icon} />
+      </svg>
+    </a>
+  )
+}
+
+export function Footer() {
+  return (
+    <footer className="bg-slate-900 text-slate-300">
+      <div className="container-narrow px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12">
+          {/* Left: Brand + contact */}
+          <div className="lg:col-span-1">
+            <Link to="/" className="inline-flex items-center gap-2 mb-4 h-[30px] md:h-[40px] w-auto max-w-[160px] md:max-w-[200px]">
+              <img
+                src={footerLogo}
+                alt="ZcaleUp - Scale Smart. Scale Fast."
+                className="h-full w-full object-contain object-left"
+              />
+            </Link>
+            <p className="text-sm leading-relaxed mb-6 max-w-xs">
+              Modern ERP solutions designed to simplify and control business operations.
+            </p>
+            <ul className="space-y-2 text-sm">
+              <li>
+                <a href="mailto:support@zcaleup.com" className="hover:text-white transition-colors">
+                  support@zcaleup.com
+                </a>
+              </li>
+              <li>
+                <a href="tel:+919876543210" className="hover:text-white transition-colors">
+                  +91 XXXXX XXXXX
+                </a>
+              </li>
+              <li>India</li>
+            </ul>
+          </div>
+
+          {/* Product */}
+          <div>
+            <h4 className="font-semibold text-white mb-4">Product</h4>
+            <ul className="space-y-3">
+              {productLinks.map(({ to, label }) => (
+                <li key={label}>
+                  <Link to={to} className="text-sm hover:text-white transition-colors">
+                    {label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Solutions */}
+          <div>
+            <h4 className="font-semibold text-white mb-4">Solutions</h4>
+            <ul className="space-y-3">
+              {solutionsLinks.map(({ to, label }) => (
+                <li key={label}>
+                  <Link to={to} className="text-sm hover:text-white transition-colors">
+                    {label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Company */}
+          <div>
+            <h4 className="font-semibold text-white mb-4">Company</h4>
+            <ul className="space-y-3">
+              {companyLinks.map(({ to, label }) => (
+                <li key={label}>
+                  <Link to={to} className="text-sm hover:text-white transition-colors">
+                    {label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <div className="flex gap-3 mt-6">
+              {socialLinks.map((s) => (
+                <SocialIcon key={s.label} href={s.href} label={s.label} icon={s.icon} />
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="border-t border-slate-800">
+        <div className="container-narrow px-4 sm:px-6 lg:px-8 py-5">
+          <p className="text-center text-sm text-slate-400">
+            © 2026 Zcaleup Technologies. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+  )
+}
