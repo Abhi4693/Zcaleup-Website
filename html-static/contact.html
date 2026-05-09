@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact — Zcaleup ERP</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body class="page-contact">
+    <header class="site-header">
+      <div class="container-narrow nav-row">
+        <a href="index.html#home" class="site-nav__logo">
+          <img src="assets/images/navbar-logo.png" alt="ZcaleUp — Scale Smart. Scale Fast." width="200" height="40" />
+        </a>
+        <ul class="site-nav__list">
+          <li><a href="index.html#home">Home</a></li>
+          <li><a href="index.html#solutions">Solutions</a></li>
+          <li><a href="index.html#industries">Industry Solutions</a></li>
+          <li><a href="index.html#support">Support</a></li>
+          <li><a href="contact.html" class="nav-link--current" aria-current="page">Contact</a></li>
+        </ul>
+        <div class="site-nav__cta">
+          <a href="contact.html#contact-form" class="btn btn--primary">Book Demo</a>
+        </div>
+        <button type="button" class="site-nav__burger" data-mobile-toggle aria-expanded="false" aria-label="Toggle menu">
+          <svg class="icon-open" width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg class="icon-close" width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="site-nav__mobile" data-mobile-nav hidden>
+        <ul>
+          <li><a href="index.html#home">Home</a></li>
+          <li><a href="index.html#solutions">Solutions</a></li>
+          <li><a href="index.html#industries">Industry Solutions</a></li>
+          <li><a href="index.html#support">Support</a></li>
+          <li><a href="contact.html" class="nav-link--current">Contact</a></li>
+          <li><a href="contact.html#contact-form" class="btn btn--primary">Book Demo</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <section class="contact-hero section-padding" aria-labelledby="contact-hero-title">
+        <div class="container-narrow">
+          <h1 id="contact-hero-title" class="heading-xl">Connect with our experts</h1>
+          <p>
+            Book a discovery call or connect with our team for expert guidance and experience a new standard of ERP software from Zcaleup.
+          </p>
+        </div>
+      </section>
+
+      <section class="contact-main">
+        <div class="container-narrow">
+          <div id="contact-success" class="contact-success" hidden>
+            <div class="contact-success__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+            </div>
+            <h2>Thank you for contacting us</h2>
+            <p>Our team will get in touch with you shortly.</p>
+          </div>
+
+          <div id="contact-main">
+            <div class="contact-layout">
+              <div class="contact-guidance">
+                <h2>Personalised guidance</h2>
+                <div class="guidance-cards">
+                  <div class="guidance-card">
+                    <h3>Product demos</h3>
+                    <p>
+                      Learn how Zcaleup ERP is built to solve your specific challenges. We provide live sessions that showcase key modules and demonstrate how they optimize your day-to-day operations.
+                    </p>
+                  </div>
+                  <div class="guidance-card">
+                    <h3>Migration &amp; implementation</h3>
+                    <p>
+                      Make ERP rollout simpler with support that customizes every phase of onboarding to meet your organization’s unique needs.
+                    </p>
+                  </div>
+                  <div class="guidance-card">
+                    <h3>Continuous support</h3>
+                    <p>
+                      Get ongoing support from a team that understands your business. Master new features and ensure Zcaleup ERP consistently delivers the results you expect.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-form-card">
+                <h2>Let&apos;s start the conversation</h2>
+                <form id="contact-form" class="form-stack" novalidate>
+                  <div class="form-field">
+                    <label for="fullName">Full name <span class="req">*</span></label>
+                    <input class="form-input" type="text" id="fullName" name="fullName" autocomplete="name" placeholder="Your full name" />
+                    <p class="form-error" data-error-for="fullName" hidden></p>
+                  </div>
+                  <div class="form-field">
+                    <label for="companyWebsite">Company website</label>
+                    <input class="form-input" type="url" id="companyWebsite" name="companyWebsite" autocomplete="url" placeholder="https://" />
+                  </div>
+                  <div class="form-field">
+                    <label for="workEmail">Work email <span class="req">*</span></label>
+                    <input class="form-input" type="email" id="workEmail" name="workEmail" autocomplete="email" placeholder="you@company.com" />
+                    <p class="form-error" data-error-for="workEmail" hidden></p>
+                  </div>
+                  <div class="form-field">
+                    <label for="phone">Phone number <span class="req">*</span></label>
+                    <input class="form-input" type="tel" id="phone" name="phone" autocomplete="tel" placeholder="10-digit mobile number" />
+                    <p class="form-error" data-error-for="phone" hidden></p>
+                  </div>
+                  <div class="form-field">
+                    <label for="industry">Industry <span class="req">*</span></label>
+                    <select class="form-select" id="industry" name="industry">
+                      <option value="">Select industry</option>
+                      <option>Manufacturing</option>
+                      <option>Distribution / Wholesale</option>
+                      <option>Retail</option>
+                      <option>Trader</option>
+                      <option>Construction</option>
+                      <option>Other</option>
+                    </select>
+                    <p class="form-error" data-error-for="industry" hidden></p>
+                  </div>
+                  <div class="form-field">
+                    <label for="companySize">Company size <span class="req">*</span></label>
+                    <select class="form-select" id="companySize" name="companySize">
+                      <option value="">Select</option>
+                      <option>Less than 50 employees</option>
+                      <option>50-100 employees</option>
+                      <option>101-500 employees</option>
+                      <option>501-1,000 employees</option>
+                      <option>More than 1,000 employees</option>
+                    </select>
+                    <p class="form-error" data-error-for="companySize" hidden></p>
+                  </div>
+                  <div class="form-field">
+                    <label for="requirements">Describe your requirements</label>
+                    <textarea
+                      class="form-textarea"
+                      id="requirements"
+                      name="requirements"
+                      rows="4"
+                      placeholder="Tell us about your business and what you’re looking for..."
+                    ></textarea>
+                  </div>
+                  <div class="form-field">
+                    <label class="form-checkbox">
+                      <input type="checkbox" id="privacyAgree" name="privacyAgree" />
+                      <span>
+                        By clicking Submit, you agree to our
+                        <a href="#">Privacy Policy</a>
+                      </span>
+                    </label>
+                    <p class="form-error" data-error-for="privacyAgree" hidden></p>
+                  </div>
+                  <div>
+                    <button type="submit" class="btn--submit">Submit</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-strip" aria-label="Contact channels">
+        <div class="container-narrow">
+          <h3>Contact us on</h3>
+          <div class="contact-strip__grid">
+            <p>
+              <strong>Mon–Fri (9:00 AM to 7:00 PM)</strong>
+              Toll-Free: 1800 123 4567
+            </p>
+            <p>
+              <strong>Email us</strong>
+              <a href="mailto:contact@zcaleup.com">contact@zcaleup.com</a>
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container-narrow site-footer__inner">
+        <div class="site-footer__grid">
+          <div class="site-footer__brand">
+            <a href="index.html#home">
+              <img src="assets/images/footer-logo.png" alt="ZcaleUp — Scale Smart. Scale Fast." width="200" height="40" />
+            </a>
+            <p>Modern ERP solutions designed to simplify and control business operations.</p>
+            <ul>
+              <li><a href="mailto:support@zcaleup.com">support@zcaleup.com</a></li>
+              <li><a href="tel:+919876543210">+91 XXXXX XXXXX</a></li>
+              <li>India</li>
+            </ul>
+          </div>
+          <div class="site-footer__col">
+            <h4>Product</h4>
+            <ul>
+              <li><a href="index.html#solutions">Overview</a></li>
+              <li><a href="index.html#solutions">Modules</a></li>
+              <li><a href="index.html#industries">Industry Solutions</a></li>
+              <li><a href="contact.html">Book a Demo</a></li>
+            </ul>
+          </div>
+          <div class="site-footer__col">
+            <h4>Solutions</h4>
+            <ul>
+              <li><a href="contact.html">Manufacturing ERP</a></li>
+              <li><a href="contact.html">Travel &amp; Expense ERP</a></li>
+              <li><a href="contact.html">Construction ERP</a></li>
+            </ul>
+          </div>
+          <div class="site-footer__col">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="contact.html">About Us</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+              <li><a href="index.html#support">Implementation &amp; Support</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms &amp; Conditions</a></li>
+            </ul>
+            <div class="site-footer__social">
+              <a href="https://instagram.com/zcaleup" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.268 4.771 1.691 5.077 4.927.06 1.281.058 2.43.058 3.37v1.69c0 1.004.006 2.153-.058 3.37-.306 3.236-1.825 4.659-5.077 4.927-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.85-.07-3.26-.268-4.771-1.691-5.077-4.927-.06-1.281-.058-2.43-.058-3.37V5.533c0-1.004.006-2.153.058-3.37.306-3.236 1.825-4.659 5.077-4.927C8.416 2.175 8.794 2.163 12 2.163zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.649.273 7.018v4.964C.273 16.351 2.695 18.728 7.052 18.928c1.28.058 1.64.072 4.948.072 3.302 0 3.644-.014 4.948-.072 4.354-.2 6.78-2.618 6.979-6.96.06-1.28.076-1.638.076-4.948 0-3.309-.016-3.668-.076-4.948-.2-4.354-2.617-6.78-6.979-6.96C15.668.014 15.26 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                </svg>
+              </a>
+              <a href="https://facebook.com/zcaleup" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                </svg>
+              </a>
+              <a href="https://x.com/zcaleup" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                </svg>
+              </a>
+              <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <div class="container-narrow">
+          <p>© 2026 Zcaleup Technologies. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+  </body>
+</html>
